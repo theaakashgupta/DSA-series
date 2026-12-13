@@ -6,7 +6,7 @@ A P L S I I G
 Y   I   R
 </pre>
 
-<p>And then read line by line: <code>&quot;PAHNAPLSIIGYIR&quot;</code>
+<p>And then read line by line: <code>&quot;PAHNAPLSIIGYIR&qu
 <p>Write the code that will take a string and make this conversion a number of rows:</p>
 
 <pre>
