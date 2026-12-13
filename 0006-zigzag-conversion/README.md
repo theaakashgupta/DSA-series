@@ -17,7 +17,7 @@ string convert(string s, int numRows);
 <p><strong class="example">Example 1:</strong></p>
 
 <pre>
-<strong>Input:</strong> s = &quot;PAYPALISHI
+<strong>Input:</strong> s = &quo
 	
 	
 	devl,vdING&quot;, numRows = 3
