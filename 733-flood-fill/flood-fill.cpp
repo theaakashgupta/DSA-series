@@ -1,0 +1,45 @@
+
+class Solution {
+public:
+
+    void dfs(int row, int col, int initColor,
+             int newColor, vector<vector<int>>& ans) {
+
+        ans[row][col] = newColor;
+
+        int n = ans.size();
+        int m = ans[0].size();
+
+        int delrow[] = {-1, 0, +1, 0};
+        int delcol[] = {0, +1, 0, -1};
+
+        for (int i = 0; i < 4; i++) {
+
+            int nrow = row + delrow[i];
+            int ncol = col + delcol[i];
+
+            if (nrow >= 0 && ncol >= 0 &&
+                nrow < n && ncol < m &&
+                ans[nrow][ncol] == initColor) {
+
+                dfs(nrow, ncol, initColor, newColor, ans);
+            }
+        }
+    }
+
+    vector<vector<int>> floodFill(vector<vector<int>>& image,
+                                  int sr, int sc, int color) {
+
+        int initColor = image[sr][sc];
+
+        vector<vector<int>> ans = image;
+
+        if (initColor == color) {
+            return ans;
+        }
+
+        dfs(sr, sc, initColor, color, ans);
+
+        return ans;
+    }
+};
